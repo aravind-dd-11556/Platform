@@ -1,0 +1,13 @@
+package com.platform.model.enums;
+
+public enum AlertType {
+    BRUTE_FORCE,
+    UNUSUAL_IP,
+    BULK_DATA_ACCESS,
+    PRIVILEGE_ESCALATION,
+    SUSPICIOUS_EXPORT,
+    AFTER_HOURS_ACCESS,
+    CONCURRENT_SESSIONS,
+    RAPID_PERMISSION_CHANGES,
+    MASS_DELETE
+}

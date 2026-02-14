@@ -1,0 +1,11 @@
+spring:
+  jpa:
+    show-sql: true
+
+  flyway:
+    locations: filesystem:${user.dir}/../../database/migration
+
+logging:
+  level:
+    com.platform: DEBUG
+    org.hibernate.SQL: DEBUG
